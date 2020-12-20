@@ -2,6 +2,7 @@ The brute Force variable combination did not reveal very promising results.
 
 There wasn't much to know about the relationship between predictors, or if in case they could be grouped together.
 
-https://github.com/kratipatidar/BDA696-MLE/issues/10#issue-771537829
+![image](https://user-images.githubusercontent.com/55113076/102708830-5b938980-4273-11eb-8f8e-10201a0c9bcb.png)
+
 
 
