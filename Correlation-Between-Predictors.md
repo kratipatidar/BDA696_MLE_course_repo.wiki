@@ -2,4 +2,7 @@ When I first started off with my analysis, I created predictors such as - On bas
 
 However, this did not entirely eliminate the correlation and there still remained some correlated predictors. 
 
-![Correlation Plot](file:///C:/bdaproject/BDA696-MLE/final_project/~/results/plots/cont_cont_corr_plot1.html)
+![image](https://user-images.githubusercontent.com/55113076/102709105-3b64ca00-4275-11eb-87eb-c51ea4dd6dc9.png)
+
+
+The yellow here represents some highly correlated predictors, with a correlation coefficient of close to 1.
